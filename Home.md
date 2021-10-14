@@ -13,4 +13,3 @@ Welcome to the obento_takeout_app wiki!
 ### 納期
 
 ### 体制
-takamuuによる自作アプリ
